@@ -32,18 +32,18 @@ export const interests = [
 ];
 
 export const quickFacts = [
-  { icon: '📍', text: 'Islamabad, Pakistan' },
-  { icon: '🎓', text: 'Computer Science Student' },
-  { icon: '💼', text: 'RedCoast' },
-  { icon: '🌐', text: 'Open to opportunities' },
-  { icon: '✨', text: 'Loves elegant, purposeful code' },
+  { icon: 'location', text: 'Islamabad, Pakistan' },
+  { icon: 'graduation', text: 'Computer Science Student' },
+  { icon: 'briefcase', text: 'RedCoast' },
+  { icon: 'globe', text: 'Open to opportunities' },
+  { icon: 'sparkles', text: 'Loves elegant, purposeful code' },
 ];
 
 export const aboutFeatures = [
-  { icon: '📱', title: 'Mobile Apps', desc: 'Flutter & native Android experiences', accent: 'violet' },
-  { icon: '🧠', title: 'Intelligent Systems', desc: 'Computer vision & LLM-powered pipelines', accent: 'magenta' },
-  { icon: '🌐', title: 'Web Platforms', desc: 'Full-stack apps with FastAPI & React', accent: 'amber' },
-  { icon: '⚙️', title: 'Low-Level Code', desc: 'Assembly games & systems programming', accent: 'blue' },
+  { icon: 'mobile', title: 'Mobile Apps', desc: 'Flutter & native Android experiences', accent: 'violet' },
+  { icon: 'brain', title: 'Intelligent Systems', desc: 'Computer vision & LLM-powered pipelines', accent: 'magenta' },
+  { icon: 'globe', title: 'Web Platforms', desc: 'Full-stack apps with FastAPI & React', accent: 'amber' },
+  { icon: 'cpu', title: 'Low-Level Code', desc: 'Assembly games & systems programming', accent: 'blue' },
 ];
 
 export const aboutStats = [
@@ -54,43 +54,43 @@ export const aboutStats = [
 
 export const stackCategories = [
   {
-    icon: '📱',
+    icon: 'mobile-desktop',
     name: 'Mobile & Desktop',
     accent: 'violet',
     tools: ['Flutter', 'Dart', 'Android Studio', 'Java', '.NET', 'WinForms'],
   },
   {
-    icon: '⚙️',
+    icon: 'languages',
     name: 'Languages',
     accent: 'blue',
     tools: ['Python', 'C++', 'C#', 'Java', 'Assembly', 'JavaScript'],
   },
   {
-    icon: '🌐',
+    icon: 'web-apis',
     name: 'Web & APIs',
     accent: 'amber',
     tools: ['HTML5', 'CSS3', 'FastAPI', 'Flask', 'REST APIs'],
   },
   {
-    icon: '🗃️',
+    icon: 'database',
     name: 'Data & Backend',
     accent: 'magenta',
     tools: ['SQL Server', 'MongoDB', 'Firebase', 'Web Scraping'],
   },
   {
-    icon: '☁️',
+    icon: 'devops',
     name: 'DevOps & Tools',
     accent: 'violet',
     tools: ['Docker', 'Kubernetes', 'GitHub', 'Linux', 'Jira', 'Trello'],
   },
   {
-    icon: '🧠',
+    icon: 'ai',
     name: 'AI & Research',
     accent: 'magenta',
     tools: ['YOLOv8', 'MediaPipe', 'Groq LLM', 'Deepfake AI', 'MPI/OpenMP'],
   },
   {
-    icon: '⛓️',
+    icon: 'blockchain',
     name: 'Blockchain',
     accent: 'amber',
     tools: ['Solidity', 'Hardhat', 'MetaMask', 'Smart Contracts'],
@@ -104,7 +104,7 @@ export const marqueeItems = [
 
 export const projects = [
   {
-    emoji: '🎓',
+    icon: 'graduation',
     name: 'ForeSyte',
     desc: 'My final-year capstone — AI exam invigilation that watches live camera feeds for cheating, flags violations in real time, and generates the report automatically.',
     tags: [
@@ -115,7 +115,7 @@ export const projects = [
     accent: 'violet',
   },
   {
-    emoji: '📄',
+    icon: 'document',
     name: 'AI Resume Analyzer',
     desc: 'Upload a resume, get an instant ATS score. Compares against job descriptions, surfaces skill gaps, and writes improvement suggestions via a Groq-hosted LLM.',
     tags: [
@@ -126,7 +126,7 @@ export const projects = [
     accent: 'magenta',
   },
   {
-    emoji: '🎙️',
+    icon: 'mic',
     name: 'Voice to Poetry',
     desc: 'Speak into your mic and get a poem spoken back in real time — Deepgram transcribes it, an LLM writes the verse, ElevenLabs speaks it aloud.',
     tags: [
@@ -138,7 +138,7 @@ export const projects = [
     accent: 'amber',
   },
   {
-    emoji: '🔔',
+    icon: 'bell',
     name: 'SmartKnock',
     desc: 'A smart doorbell app bridging hardware and software — real-time notifications, Firebase backend, ESP32 integration.',
     tags: [
@@ -148,7 +148,7 @@ export const projects = [
     accent: 'amber',
   },
   {
-    emoji: '💸',
+    icon: 'coins',
     name: 'Decentralized Crowdfunding DApp',
     desc: 'A blockchain crowdfunding platform with on-chain KYC, campaign management, and ETH contributions via MetaMask.',
     tags: [
@@ -158,7 +158,7 @@ export const projects = [
     accent: 'blue',
   },
   {
-    emoji: '🎪',
+    icon: 'calendar',
     name: 'EventSync',
     desc: 'Full-stack event management with booking, auth, and real-time syncing — dockerized microservices for scale.',
     tags: [
@@ -168,7 +168,7 @@ export const projects = [
     accent: 'violet',
   },
   {
-    emoji: '🕸️',
+    icon: 'network',
     name: 'Parallel Influence Maximization',
     desc: 'A research implementation identifying influential users in social networks — graph analysis parallelized across MPI and OpenMP.',
     tags: [
@@ -178,7 +178,7 @@ export const projects = [
     accent: 'magenta',
   },
   {
-    emoji: '🏥',
+    icon: 'health',
     name: 'Hospital Network Sim',
     desc: 'An international hospital network in Cisco Packet Tracer — EIGRP routing, DHCP, and NAT across ICU, ER, and wards.',
     tags: [
@@ -188,7 +188,7 @@ export const projects = [
     accent: 'amber',
   },
   {
-    emoji: '💪',
+    icon: 'fitness',
     name: 'Flex Gym Trainer',
     desc: 'A desktop gym management system — memberships, trainer schedules, and billing on a clean .NET + SQL Server stack.',
     tags: [
@@ -197,7 +197,7 @@ export const projects = [
     accent: 'blue',
   },
   {
-    emoji: '👾',
+    icon: 'game',
     name: 'PacMan in Assembly',
     desc: 'The classic arcade game rebuilt from scratch in x86 Assembly — low-level graphics, collisions, score tracking.',
     tags: [
@@ -206,7 +206,7 @@ export const projects = [
     accent: 'violet',
   },
   {
-    emoji: '🟦',
+    icon: 'puzzle',
     name: 'Tetris (C++ / SFML)',
     desc: 'Tetris built with C++ and SFML — real-time rendering, scoring, and all the classic mechanics from scratch.',
     tags: [

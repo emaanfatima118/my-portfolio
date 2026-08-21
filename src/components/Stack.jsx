@@ -3,6 +3,7 @@ import { Reveal, StaggerGroup, StaggerItem } from './Reveal.jsx';
 import { useTilt } from '../hooks/useTilt.js';
 import { useDesktopFX } from '../hooks/useDesktopFX.js';
 import { accentFor } from '../utils/accents.js';
+import { Icon } from '../utils/icons.jsx';
 
 function StackCard({ cat, index }) {
   const tilt = useTilt({ max: 8, scale: 1.03 });
@@ -22,7 +23,7 @@ function StackCard({ cat, index }) {
       }}
       {...(isFine ? tilt.handlers : {})}
     >
-      <div className="stack-card-icon">{cat.icon}</div>
+      <div className="stack-card-icon"><Icon name={cat.icon} size={20} /></div>
       <div className="stack-card-name">{cat.name}</div>
       <div>
         {cat.tools.map((tool) => (

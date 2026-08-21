@@ -4,12 +4,13 @@ import { Reveal, StaggerGroup, StaggerItem } from './Reveal.jsx';
 import { useTilt } from '../hooks/useTilt.js';
 import { useDesktopFX } from '../hooks/useDesktopFX.js';
 import { accentFor } from '../utils/accents.js';
+import { Icon } from '../utils/icons.jsx';
 
 function FeatureCard({ feature }) {
   const acc = accentFor(feature.accent);
   return (
     <StaggerItem className="feature-card" style={{ '--card-accent': acc.color, '--card-glow': acc.glow }}>
-      <span className="feature-icon">{feature.icon}</span>
+      <span className="feature-icon"><Icon name={feature.icon} size={17} /></span>
       <div>
         <div className="feature-title">{feature.title}</div>
         <div className="feature-desc">{feature.desc}</div>
@@ -82,7 +83,7 @@ export function About() {
               <div className="fact-list">
                 {quickFacts.map((fact) => (
                   <div className="fact-row" key={fact.text}>
-                    <span className="fact-icon">{fact.icon}</span>
+                    <span className="fact-icon"><Icon name={fact.icon} size={14} /></span>
                     <span>{fact.text}</span>
                   </div>
                 ))}

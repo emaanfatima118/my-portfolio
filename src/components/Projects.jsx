@@ -5,6 +5,7 @@ import { VideoModal } from './VideoModal.jsx';
 import { useTilt } from '../hooks/useTilt.js';
 import { useDesktopFX } from '../hooks/useDesktopFX.js';
 import { accentFor } from '../utils/accents.js';
+import { Icon } from '../utils/icons.jsx';
 
 function ArrowIcon() {
   return (
@@ -44,7 +45,7 @@ function ProjectCard({ project, index, onPlayVideo }) {
       <span className="project-index">{String(index + 1).padStart(2, '0')}</span>
       <div className="project-card-top">
         <span className="project-emoji-badge">
-          <span className="project-emoji">{project.emoji}</span>
+          <Icon name={project.icon} size={22} />
         </span>
         {project.featured && <span className="project-featured-badge">Featured</span>}
       </div>
