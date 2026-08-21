@@ -1,0 +1,234 @@
+export const socials = {
+  github: 'https://github.com/emaanfatima118',
+  linkedin: 'https://www.linkedin.com/in/emaan-fatima-42723a311',
+};
+
+export const resumeUrl = '/EmaanFatima-CV.pdf';
+
+export const navLinks = [
+  { id: 'about', label: 'About' },
+  { id: 'stack', label: 'Stack' },
+  { id: 'projects', label: 'Work' },
+  { id: 'contact', label: 'Contact' },
+];
+
+export const heroStats = [
+  { value: 20, suffix: '+', label: 'Repositories' },
+  { value: 6, suffix: '+', label: 'Languages' },
+  { value: null, display: '∞', label: 'Curiosity' },
+];
+
+export const interests = [
+  { label: 'AI Research', hot: true },
+  { label: 'Mobile Dev', hot: true },
+  { label: 'Open Source', hot: false },
+  { label: 'AI Agents', hot: false },
+  { label: 'Web Scraping', hot: true },
+  { label: 'Networks', hot: false },
+  { label: 'System Design', hot: false },
+  { label: 'C++ Games', hot: false },
+  { label: 'Full-Stack', hot: true },
+  { label: 'DevOps', hot: false },
+];
+
+export const quickFacts = [
+  { icon: '📍', text: 'Islamabad, Pakistan' },
+  { icon: '🎓', text: 'Computer Science Student' },
+  { icon: '💼', text: 'RedCoast' },
+  { icon: '🌐', text: 'Open to opportunities' },
+  { icon: '✨', text: 'Loves elegant, purposeful code' },
+];
+
+export const aboutFeatures = [
+  { icon: '📱', title: 'Mobile Apps', desc: 'Flutter & native Android experiences', accent: 'violet' },
+  { icon: '🧠', title: 'Intelligent Systems', desc: 'Computer vision & LLM-powered pipelines', accent: 'magenta' },
+  { icon: '🌐', title: 'Web Platforms', desc: 'Full-stack apps with FastAPI & React', accent: 'amber' },
+  { icon: '⚙️', title: 'Low-Level Code', desc: 'Assembly games & systems programming', accent: 'blue' },
+];
+
+export const aboutStats = [
+  { value: '6+', label: 'Languages' },
+  { value: '20+', label: 'Repositories' },
+  { value: '3', label: 'Capstone-grade builds' },
+];
+
+export const stackCategories = [
+  {
+    icon: '📱',
+    name: 'Mobile & Desktop',
+    accent: 'violet',
+    tools: ['Flutter', 'Dart', 'Android Studio', 'Java', '.NET', 'WinForms'],
+  },
+  {
+    icon: '⚙️',
+    name: 'Languages',
+    accent: 'blue',
+    tools: ['Python', 'C++', 'C#', 'Java', 'Assembly', 'JavaScript'],
+  },
+  {
+    icon: '🌐',
+    name: 'Web & APIs',
+    accent: 'amber',
+    tools: ['HTML5', 'CSS3', 'FastAPI', 'Flask', 'REST APIs'],
+  },
+  {
+    icon: '🗃️',
+    name: 'Data & Backend',
+    accent: 'magenta',
+    tools: ['SQL Server', 'MongoDB', 'Firebase', 'Web Scraping'],
+  },
+  {
+    icon: '☁️',
+    name: 'DevOps & Tools',
+    accent: 'violet',
+    tools: ['Docker', 'Kubernetes', 'GitHub', 'Linux', 'Jira', 'Trello'],
+  },
+  {
+    icon: '🧠',
+    name: 'AI & Research',
+    accent: 'magenta',
+    tools: ['YOLOv8', 'MediaPipe', 'Groq LLM', 'Deepfake AI', 'MPI/OpenMP'],
+  },
+  {
+    icon: '⛓️',
+    name: 'Blockchain',
+    accent: 'amber',
+    tools: ['Solidity', 'Hardhat', 'MetaMask', 'Smart Contracts'],
+  },
+];
+
+export const marqueeItems = [
+  'Flutter', 'Python', 'Docker', 'FastAPI', 'Firebase', 'Kubernetes',
+  'C++', 'React', 'YOLOv8', 'Solidity', 'MongoDB', 'MediaPipe',
+];
+
+export const projects = [
+  {
+    emoji: '🎓',
+    name: 'ForeSyte',
+    desc: 'My final-year capstone — AI exam invigilation that watches live camera feeds for cheating, flags violations in real time, and generates the report automatically.',
+    tags: [
+      { label: 'FastAPI' }, { label: 'YOLOv8' }, { label: 'MediaPipe' }, { label: 'Celery/Redis', hot: true },
+    ],
+    link: 'https://github.com/emaanfatima118/Foresyte-backend',
+    featured: true,
+    accent: 'violet',
+  },
+  {
+    emoji: '📄',
+    name: 'AI Resume Analyzer',
+    desc: 'Upload a resume, get an instant ATS score. Compares against job descriptions, surfaces skill gaps, and writes improvement suggestions via a Groq-hosted LLM.',
+    tags: [
+      { label: 'FastAPI' }, { label: 'React' }, { label: 'MongoDB' }, { label: 'Groq LLM', hot: true },
+    ],
+    link: 'https://github.com/emaanfatima118/ai-resume-analyzer',
+    featured: true,
+    accent: 'magenta',
+  },
+  {
+    emoji: '🎙️',
+    name: 'Voice to Poetry',
+    desc: 'Speak into your mic and get a poem spoken back in real time — Deepgram transcribes it, an LLM writes the verse, ElevenLabs speaks it aloud.',
+    tags: [
+      { label: 'FastAPI' }, { label: 'Deepgram' }, { label: 'ElevenLabs' }, { label: 'Groq LLM', hot: true },
+    ],
+    link: 'https://github.com/emaanfatima118/poem-voice-agent',
+    video: '/videos/voice-to-poetry-demo.mp4',
+    featured: true,
+    accent: 'amber',
+  },
+  {
+    emoji: '🔔',
+    name: 'SmartKnock',
+    desc: 'A smart doorbell app bridging hardware and software — real-time notifications, Firebase backend, ESP32 integration.',
+    tags: [
+      { label: 'Java' }, { label: 'Firebase' }, { label: 'ESP32' }, { label: 'IoT', hot: true },
+    ],
+    link: 'https://github.com/emaanfatima118/SmartKnock',
+    accent: 'amber',
+  },
+  {
+    emoji: '💸',
+    name: 'Decentralized Crowdfunding DApp',
+    desc: 'A blockchain crowdfunding platform with on-chain KYC, campaign management, and ETH contributions via MetaMask.',
+    tags: [
+      { label: 'Solidity' }, { label: 'Hardhat' }, { label: 'React' }, { label: 'MetaMask', hot: true },
+    ],
+    link: 'https://github.com/emaanfatima118/Decentralized-CrowdFunding-DApp',
+    accent: 'blue',
+  },
+  {
+    emoji: '🎪',
+    name: 'EventSync',
+    desc: 'Full-stack event management with booking, auth, and real-time syncing — dockerized microservices for scale.',
+    tags: [
+      { label: 'Flask' }, { label: 'FastAPI' }, { label: 'Docker' }, { label: 'Kubernetes', hot: true },
+    ],
+    link: 'https://github.com/emaanfatima118/CS4067-Assgt-EventBooking-i220869-Emaan-repo',
+    accent: 'violet',
+  },
+  {
+    emoji: '🕸️',
+    name: 'Parallel Influence Maximization',
+    desc: 'A research implementation identifying influential users in social networks — graph analysis parallelized across MPI and OpenMP.',
+    tags: [
+      { label: 'C++' }, { label: 'MPI' }, { label: 'OpenMP' }, { label: 'METIS', hot: true },
+    ],
+    link: 'https://github.com/emaanfatima118/Parallel-social-behavior-based-algorithm-for-identi-cation-of-in-uential-users-in-social-network',
+    accent: 'magenta',
+  },
+  {
+    emoji: '🏥',
+    name: 'Hospital Network Sim',
+    desc: 'An international hospital network in Cisco Packet Tracer — EIGRP routing, DHCP, and NAT across ICU, ER, and wards.',
+    tags: [
+      { label: 'Packet Tracer' }, { label: 'EIGRP' }, { label: 'Networking', hot: true },
+    ],
+    link: 'https://github.com/emaanfatima118/HospitalNetwork',
+    accent: 'amber',
+  },
+  {
+    emoji: '💪',
+    name: 'Flex Gym Trainer',
+    desc: 'A desktop gym management system — memberships, trainer schedules, and billing on a clean .NET + SQL Server stack.',
+    tags: [
+      { label: '.NET' }, { label: 'C#' }, { label: 'Desktop App', hot: true },
+    ],
+    accent: 'blue',
+  },
+  {
+    emoji: '👾',
+    name: 'PacMan in Assembly',
+    desc: 'The classic arcade game rebuilt from scratch in x86 Assembly — low-level graphics, collisions, score tracking.',
+    tags: [
+      { label: 'Assembly x86' }, { label: 'Game Dev', hot: true },
+    ],
+    accent: 'violet',
+  },
+  {
+    emoji: '🟦',
+    name: 'Tetris (C++ / SFML)',
+    desc: 'Tetris built with C++ and SFML — real-time rendering, scoring, and all the classic mechanics from scratch.',
+    tags: [
+      { label: 'C++' }, { label: 'SFML' }, { label: 'Game Dev', hot: true },
+    ],
+    accent: 'magenta',
+  },
+];
+
+export const snippets = [
+  'const build = () => dream();',
+  'flutter run --release',
+  'git push origin main',
+  'import tensorflow as tf',
+  'SELECT * FROM ideas',
+  'docker-compose up',
+  '@override Widget build()',
+  'async def scrape(url):',
+  'ESP32.begin(wifi)',
+  'class AI extends Human',
+  'void onCreate(Bundle b)',
+  'kubectl apply -f app.yaml',
+  'deepfake.detect(frame)',
+  'firebase.auth().signIn()',
+];
