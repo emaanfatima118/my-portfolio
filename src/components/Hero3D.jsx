@@ -31,8 +31,8 @@ function Core() {
     <Float speed={1.6} rotationIntensity={0.7} floatIntensity={1.4}>
       <Icosahedron ref={meshRef} args={[1.35, 6]}>
         <MeshDistortMaterial
-          color="#8B5CF6"
-          emissive="#5b21b6"
+          color="#14E3C0"
+          emissive="#0B6B5C"
           emissiveIntensity={0.4}
           roughness={0.15}
           metalness={0.9}
@@ -54,7 +54,7 @@ function ShellWireframe() {
   });
   return (
     <Icosahedron ref={ref} args={[1.9, 1]}>
-      <meshBasicMaterial color="#F72585" wireframe transparent opacity={0.22} />
+      <meshBasicMaterial color="#FF4D6D" wireframe transparent opacity={0.22} />
     </Icosahedron>
   );
 }
@@ -69,10 +69,10 @@ function OrbitRings() {
   return (
     <>
       <Torus ref={r1} args={[2.5, 0.012, 16, 120]} rotation={[1.1, 0.4, 0]}>
-        <meshBasicMaterial color="#FFD166" transparent opacity={0.5} />
+        <meshBasicMaterial color="#FFB93F" transparent opacity={0.5} />
       </Torus>
       <Torus ref={r2} args={[2.9, 0.008, 16, 120]} rotation={[0.3, 1.2, 0.6]}>
-        <meshBasicMaterial color="#4C8DFF" transparent opacity={0.4} />
+        <meshBasicMaterial color="#7B6EF6" transparent opacity={0.4} />
       </Torus>
     </>
   );
@@ -88,8 +88,8 @@ function Satellites() {
     <Float key={i} speed={1.2 + i * 0.3} rotationIntensity={1.4} floatIntensity={2}>
       <Octahedron args={[0.14 + i * 0.03, 0]} position={pos}>
         <meshStandardMaterial
-          color={i === 0 ? '#FF6B9D' : i === 1 ? '#C77DFF' : '#FFD166'}
-          emissive={i === 0 ? '#FF6B9D' : i === 1 ? '#C77DFF' : '#FFD166'}
+          color={i === 0 ? '#FF8FA8' : i === 1 ? '#6FFFE4' : '#FFB93F'}
+          emissive={i === 0 ? '#FF8FA8' : i === 1 ? '#6FFFE4' : '#FFB93F'}
           emissiveIntensity={0.6}
           roughness={0.3}
         />
@@ -106,9 +106,9 @@ export default function Hero3D() {
       gl={{ antialias: true, alpha: true }}
     >
       <ambientLight intensity={0.5} />
-      <pointLight position={[4, 3, 4]} intensity={10} color="#C77DFF" distance={12} />
-      <pointLight position={[-4, -2, 3]} intensity={12} color="#F72585" distance={12} />
-      <pointLight position={[0, 4, -3]} intensity={8} color="#FFD166" distance={14} />
+      <pointLight position={[4, 3, 4]} intensity={10} color="#6FFFE4" distance={12} />
+      <pointLight position={[-4, -2, 3]} intensity={12} color="#FF4D6D" distance={12} />
+      <pointLight position={[0, 4, -3]} intensity={8} color="#FFB93F" distance={14} />
 
       <Rig>
         <Core />
@@ -117,7 +117,7 @@ export default function Hero3D() {
         <Satellites />
       </Rig>
 
-      <Sparkles count={70} scale={7} size={1.6} speed={0.25} opacity={0.55} color="#C77DFF" />
+      <Sparkles count={70} scale={7} size={1.6} speed={0.25} opacity={0.55} color="#6FFFE4" />
 
       <EffectComposer>
         <Bloom luminanceThreshold={0.15} luminanceSmoothing={0.9} intensity={0.65} mipmapBlur />

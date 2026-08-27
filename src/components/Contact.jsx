@@ -34,13 +34,13 @@ export function Contact() {
     <section id="contact" className="section section-alt">
       <motion.div
         className="ambient-blob"
-        style={{ width: 500, height: 500, top: -180, left: '50%', marginLeft: -420, background: 'var(--violet)', opacity: 0.12 }}
+        style={{ width: 500, height: 500, top: -180, left: '50%', marginLeft: -420, background: 'var(--teal)', opacity: 0.12 }}
         animate={{ x: [0, 40, 0], y: [0, 20, 0] }}
         transition={{ duration: 15, repeat: Infinity, ease: 'easeInOut' }}
       />
       <motion.div
         className="ambient-blob"
-        style={{ width: 420, height: 420, bottom: -160, left: '50%', marginLeft: 80, background: 'var(--magenta)', opacity: 0.1 }}
+        style={{ width: 420, height: 420, bottom: -160, left: '50%', marginLeft: 80, background: 'var(--coral)', opacity: 0.1 }}
         animate={{ x: [0, -30, 0], y: [0, -20, 0] }}
         transition={{ duration: 17, repeat: Infinity, ease: 'easeInOut', delay: 1.5 }}
       />

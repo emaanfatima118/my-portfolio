@@ -24,6 +24,10 @@ import {
   Award,
   Medal,
   Building2,
+  Rocket,
+  Zap,
+  GitBranch,
+  Terminal,
 } from 'lucide-react';
 
 /**
@@ -67,6 +71,10 @@ export const ICONS = {
   award: Award,
   medal: Medal,
   building: Building2,
+  rocket: Rocket,
+  zap: Zap,
+  branch: GitBranch,
+  terminal: Terminal,
 };
 
 export function Icon({ name, ...props }) {
