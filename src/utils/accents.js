@@ -1,12 +1,12 @@
 /** Shared accent-color lookup so cards/badges across sections can share a palette. */
 export const ACCENTS = {
-  teal: { color: 'var(--teal-light)', glow: 'var(--glow-teal)', solid: 'var(--teal)' },
-  coral: { color: 'var(--coral-soft)', glow: 'var(--glow-coral)', solid: 'var(--coral)' },
-  gold: { color: 'var(--gold)', glow: 'var(--glow-gold)', solid: 'var(--gold)' },
-  indigo: { color: 'var(--indigo)', glow: 'var(--glow-indigo)', solid: 'var(--indigo)' },
+  plum: { color: 'var(--plum)', glow: 'var(--glow-plum)', solid: 'var(--plum)' },
+  rose: { color: 'var(--rose-ink)', glow: 'var(--glow-rose)', solid: 'var(--rose)' },
+  blush: { color: 'var(--blush-ink)', glow: 'var(--glow-blush)', solid: 'var(--blush)' },
+  gold: { color: 'var(--gold-ink)', glow: 'var(--glow-gold)', solid: 'var(--gold)' },
 };
 
-const ORDER = ['teal', 'coral', 'gold', 'indigo'];
+const ORDER = ['plum', 'rose', 'blush', 'gold'];
 
 export function accentFor(key, index = 0) {
   return ACCENTS[key] ?? ACCENTS[ORDER[index % ORDER.length]];

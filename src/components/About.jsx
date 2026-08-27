@@ -25,8 +25,8 @@ export function About() {
 
   return (
     <section id="about" className="section">
-      <div className="ambient-blob" style={{ width: 480, height: 480, top: -160, left: -180, background: 'var(--teal)', opacity: 0.14 }} />
-      <div className="ambient-blob" style={{ width: 360, height: 360, bottom: -140, right: -120, background: 'var(--coral)', opacity: 0.1 }} />
+      <div className="ambient-blob" style={{ width: 480, height: 480, top: -160, left: -180, background: 'var(--plum)', opacity: 0.14 }} />
+      <div className="ambient-blob" style={{ width: 360, height: 360, bottom: -140, right: -120, background: 'var(--rose)', opacity: 0.1 }} />
       <span className="section-numeral">01</span>
 
       <div className="section-inner">

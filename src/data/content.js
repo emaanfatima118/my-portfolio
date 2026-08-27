@@ -41,10 +41,10 @@ export const quickFacts = [
 ];
 
 export const aboutFeatures = [
-  { icon: 'mobile', title: 'Mobile Apps', desc: 'Flutter & native Android experiences', accent: 'teal' },
-  { icon: 'brain', title: 'Intelligent Systems', desc: 'Computer vision & LLM-powered pipelines', accent: 'coral' },
-  { icon: 'globe', title: 'Web Platforms', desc: 'Full-stack apps with FastAPI & React', accent: 'gold' },
-  { icon: 'cpu', title: 'Low-Level Code', desc: 'Assembly games & systems programming', accent: 'indigo' },
+  { icon: 'mobile', title: 'Mobile Apps', desc: 'Flutter & native Android experiences', accent: 'plum' },
+  { icon: 'brain', title: 'Intelligent Systems', desc: 'Computer vision & LLM-powered pipelines', accent: 'rose' },
+  { icon: 'globe', title: 'Web Platforms', desc: 'Full-stack apps with FastAPI & React', accent: 'blush' },
+  { icon: 'cpu', title: 'Low-Level Code', desc: 'Assembly games & systems programming', accent: 'gold' },
 ];
 
 export const aboutStats = [
@@ -61,7 +61,7 @@ export const experience = [
     current: true,
     desc: 'GitHub workflows and CI/CD pipelines, plus building and testing an AI voice-bot web app.',
     tags: ['CI/CD', 'GitHub Actions', 'AI Voice Bot'],
-    accent: 'teal',
+    accent: 'plum',
   },
   {
     role: 'Associate Software Engineer',
@@ -69,7 +69,7 @@ export const experience = [
     period: 'Jun 2025 — Jul 2026',
     desc: 'Professional Flutter development — shipped an AI image-generation app with Flutter and Firebase, then moved onto a client web project doing mostly Next.js frontend.',
     tags: ['Flutter', 'Firebase', 'Next.js'],
-    accent: 'coral',
+    accent: 'rose',
   },
   {
     role: 'Lab Intern',
@@ -77,7 +77,7 @@ export const experience = [
     period: 'Dec 2024 — May 2025',
     desc: 'Web scraping with Selenium and BeautifulSoup, plus research on deepfake AI models and dataset collection.',
     tags: ['Selenium', 'Deepfake AI', 'Research'],
-    accent: 'gold',
+    accent: 'blush',
   },
   {
     role: 'Mobile Development Intern',
@@ -85,7 +85,7 @@ export const experience = [
     period: 'Jul 2024 — Aug 2024',
     desc: 'Firebase backend work paired with a Java-based mobile frontend.',
     tags: ['Java', 'Firebase', 'Android'],
-    accent: 'indigo',
+    accent: 'gold',
   },
   {
     role: 'Supply Chain Intern',
@@ -93,7 +93,7 @@ export const experience = [
     period: 'Jul 2024 — Aug 2024',
     desc: 'Data management workshops in MS Access and dashboards; product analysis and machinery categorization.',
     tags: ['MS Access', 'Data Analysis'],
-    accent: 'teal',
+    accent: 'plum',
   },
 ];
 
@@ -102,13 +102,13 @@ export const honors = [
     icon: 'award',
     title: "Dean's List",
     desc: 'Semesters 4, 5, 7 & 8 — FAST-NUCES',
-    accent: 'gold',
+    accent: 'blush',
   },
   {
     icon: 'medal',
     title: 'Silver Medal',
     desc: '7th Semester — FAST-NUCES',
-    accent: 'teal',
+    accent: 'plum',
   },
 ];
 
@@ -116,43 +116,43 @@ export const stackCategories = [
   {
     icon: 'mobile-desktop',
     name: 'Mobile & Desktop',
-    accent: 'teal',
+    accent: 'plum',
     tools: ['Flutter', 'Dart', 'Android Studio', 'Java', '.NET', 'WinForms'],
   },
   {
     icon: 'languages',
     name: 'Languages',
-    accent: 'indigo',
+    accent: 'gold',
     tools: ['Python', 'C++', 'C#', 'Java', 'Assembly', 'JavaScript'],
   },
   {
     icon: 'web-apis',
     name: 'Web & APIs',
-    accent: 'gold',
+    accent: 'blush',
     tools: ['HTML5', 'CSS3', 'FastAPI', 'Flask', 'REST APIs'],
   },
   {
     icon: 'database',
     name: 'Data & Backend',
-    accent: 'coral',
+    accent: 'rose',
     tools: ['SQL Server', 'MongoDB', 'Firebase', 'Web Scraping'],
   },
   {
     icon: 'devops',
     name: 'DevOps & Tools',
-    accent: 'teal',
+    accent: 'plum',
     tools: ['Docker', 'Kubernetes', 'GitHub', 'Linux', 'Jira', 'Trello'],
   },
   {
     icon: 'ai',
     name: 'AI & Research',
-    accent: 'coral',
+    accent: 'rose',
     tools: ['YOLOv8', 'MediaPipe', 'Groq LLM', 'Deepfake AI', 'MPI/OpenMP'],
   },
   {
     icon: 'blockchain',
     name: 'Blockchain',
-    accent: 'gold',
+    accent: 'blush',
     tools: ['Solidity', 'Hardhat', 'MetaMask', 'Smart Contracts'],
   },
 ];
@@ -172,7 +172,7 @@ export const projects = [
     ],
     link: 'https://github.com/emaanfatima118/Foresyte-backend',
     featured: true,
-    accent: 'teal',
+    accent: 'plum',
   },
   {
     icon: 'document',
@@ -183,7 +183,7 @@ export const projects = [
     ],
     link: 'https://github.com/emaanfatima118/ai-resume-analyzer',
     featured: true,
-    accent: 'coral',
+    accent: 'rose',
   },
   {
     icon: 'mic',
@@ -195,7 +195,7 @@ export const projects = [
     link: 'https://github.com/emaanfatima118/poem-voice-agent',
     video: '/videos/voice-to-poetry-demo.mp4',
     featured: true,
-    accent: 'gold',
+    accent: 'blush',
   },
   {
     icon: 'bell',
@@ -205,7 +205,7 @@ export const projects = [
       { label: 'Java' }, { label: 'Firebase' }, { label: 'ESP32' }, { label: 'IoT', hot: true },
     ],
     link: 'https://github.com/emaanfatima118/SmartKnock',
-    accent: 'gold',
+    accent: 'blush',
   },
   {
     icon: 'coins',
@@ -215,7 +215,7 @@ export const projects = [
       { label: 'Solidity' }, { label: 'Hardhat' }, { label: 'React' }, { label: 'MetaMask', hot: true },
     ],
     link: 'https://github.com/emaanfatima118/Decentralized-CrowdFunding-DApp',
-    accent: 'indigo',
+    accent: 'gold',
   },
   {
     icon: 'calendar',
@@ -225,7 +225,7 @@ export const projects = [
       { label: 'Flask' }, { label: 'FastAPI' }, { label: 'Docker' }, { label: 'Kubernetes', hot: true },
     ],
     link: 'https://github.com/emaanfatima118/CS4067-Assgt-EventBooking-i220869-Emaan-repo',
-    accent: 'teal',
+    accent: 'plum',
   },
   {
     icon: 'network',
@@ -235,7 +235,7 @@ export const projects = [
       { label: 'C++' }, { label: 'MPI' }, { label: 'OpenMP' }, { label: 'METIS', hot: true },
     ],
     link: 'https://github.com/emaanfatima118/Parallel-social-behavior-based-algorithm-for-identi-cation-of-in-uential-users-in-social-network',
-    accent: 'coral',
+    accent: 'rose',
   },
   {
     icon: 'health',
@@ -245,7 +245,7 @@ export const projects = [
       { label: 'Packet Tracer' }, { label: 'EIGRP' }, { label: 'Networking', hot: true },
     ],
     link: 'https://github.com/emaanfatima118/HospitalNetwork',
-    accent: 'gold',
+    accent: 'blush',
   },
   {
     icon: 'fitness',
@@ -254,7 +254,7 @@ export const projects = [
     tags: [
       { label: '.NET' }, { label: 'C#' }, { label: 'Desktop App', hot: true },
     ],
-    accent: 'indigo',
+    accent: 'gold',
   },
   {
     icon: 'game',
@@ -263,7 +263,7 @@ export const projects = [
     tags: [
       { label: 'Assembly x86' }, { label: 'Game Dev', hot: true },
     ],
-    accent: 'teal',
+    accent: 'plum',
   },
   {
     icon: 'puzzle',
@@ -272,7 +272,7 @@ export const projects = [
     tags: [
       { label: 'C++' }, { label: 'SFML' }, { label: 'Game Dev', hot: true },
     ],
-    accent: 'coral',
+    accent: 'rose',
   },
 ];
 

@@ -82,8 +82,8 @@ export function Projects() {
 
   return (
     <section id="projects" className="section">
-      <div className="ambient-blob" style={{ width: 460, height: 460, top: -120, right: -140, background: 'var(--indigo)', opacity: 0.1 }} />
-      <div className="ambient-blob" style={{ width: 340, height: 340, bottom: 40, left: -160, background: 'var(--gold)', opacity: 0.08 }} />
+      <div className="ambient-blob" style={{ width: 460, height: 460, top: -120, right: -140, background: 'var(--gold)', opacity: 0.1 }} />
+      <div className="ambient-blob" style={{ width: 340, height: 340, bottom: 40, left: -160, background: 'var(--blush)', opacity: 0.08 }} />
       <span className="section-numeral">04</span>
 
       <div className="section-inner">

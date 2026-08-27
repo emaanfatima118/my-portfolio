@@ -79,13 +79,16 @@ export function Hero() {
       <div className="hero-spotlight" aria-hidden="true" />
 
       {show3D && (
-        <div className="hero-3d-stage" aria-hidden="true">
-          <ErrorBoundary>
-            <Suspense fallback={null}>
-              <Hero3D />
-            </Suspense>
-          </ErrorBoundary>
-        </div>
+        <>
+          <div className="hero-3d-backdrop" aria-hidden="true" />
+          <div className="hero-3d-stage" aria-hidden="true">
+            <ErrorBoundary>
+              <Suspense fallback={null}>
+                <Hero3D />
+              </Suspense>
+            </ErrorBoundary>
+          </div>
+        </>
       )}
 
       <div className="code-floats" aria-hidden="true">

@@ -5,12 +5,12 @@ import { Icon } from '../utils/icons.jsx';
 import { accentFor } from '../utils/accents.js';
 
 const FLOATERS = [
-  { name: 'rocket', top: '4%', left: '2%', accent: 'coral', size: 26, dur: 9 },
-  { name: 'sparkles', top: '16%', left: '92%', accent: 'gold', size: 20, dur: 11 },
-  { name: 'zap', top: '46%', left: '95%', accent: 'teal', size: 22, dur: 8 },
-  { name: 'branch', top: '72%', left: '3%', accent: 'indigo', size: 20, dur: 10 },
-  { name: 'terminal', top: '92%', left: '90%', accent: 'coral', size: 24, dur: 12 },
-  { name: 'brain', top: '30%', left: '5%', accent: 'gold', size: 18, dur: 13 },
+  { name: 'rocket', top: '4%', left: '2%', accent: 'rose', size: 26, dur: 9 },
+  { name: 'sparkles', top: '16%', left: '92%', accent: 'blush', size: 20, dur: 11 },
+  { name: 'zap', top: '46%', left: '95%', accent: 'plum', size: 22, dur: 8 },
+  { name: 'branch', top: '72%', left: '3%', accent: 'gold', size: 20, dur: 10 },
+  { name: 'terminal', top: '92%', left: '90%', accent: 'rose', size: 24, dur: 12 },
+  { name: 'brain', top: '30%', left: '5%', accent: 'blush', size: 18, dur: 13 },
 ];
 
 function Floaters() {
@@ -86,13 +86,13 @@ export function Experience() {
     <section id="experience" className="section section-alt">
       <motion.div
         className="ambient-blob"
-        style={{ width: 440, height: 440, top: -140, right: -160, background: 'var(--gold)', opacity: 0.09 }}
+        style={{ width: 440, height: 440, top: -140, right: -160, background: 'var(--blush)', opacity: 0.09 }}
         animate={{ x: [0, -30, 0], y: [0, 24, 0] }}
         transition={{ duration: 16, repeat: Infinity, ease: 'easeInOut' }}
       />
       <motion.div
         className="ambient-blob"
-        style={{ width: 340, height: 340, bottom: -120, left: -140, background: 'var(--teal)', opacity: 0.11 }}
+        style={{ width: 340, height: 340, bottom: -120, left: -140, background: 'var(--plum)', opacity: 0.11 }}
         animate={{ x: [0, 26, 0], y: [0, -20, 0] }}
         transition={{ duration: 14, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
       />
