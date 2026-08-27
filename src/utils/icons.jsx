@@ -21,6 +21,9 @@ import {
   Dumbbell,
   Gamepad2,
   Puzzle,
+  Award,
+  Medal,
+  Building2,
 } from 'lucide-react';
 
 /**
@@ -59,6 +62,11 @@ export const ICONS = {
   fitness: Dumbbell,
   game: Gamepad2,
   puzzle: Puzzle,
+
+  // experience / honors
+  award: Award,
+  medal: Medal,
+  building: Building2,
 };
 
 export function Icon({ name, ...props }) {

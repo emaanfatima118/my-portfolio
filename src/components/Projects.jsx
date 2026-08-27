@@ -84,10 +84,10 @@ export function Projects() {
     <section id="projects" className="section">
       <div className="ambient-blob" style={{ width: 460, height: 460, top: -120, right: -140, background: 'var(--blue)', opacity: 0.1 }} />
       <div className="ambient-blob" style={{ width: 340, height: 340, bottom: 40, left: -160, background: 'var(--amber)', opacity: 0.08 }} />
-      <span className="section-numeral">03</span>
+      <span className="section-numeral">04</span>
 
       <div className="section-inner">
-        <div className="eyebrow-line">03 — PROJECTS</div>
+        <div className="eyebrow-line">04 — PROJECTS</div>
         <Reveal>
           <div className="section-label">Things I've built</div>
           <h2 className="section-title">

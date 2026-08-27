@@ -41,10 +41,10 @@ export function Stack() {
     <section id="stack" className="section section-alt">
       <div className="ambient-blob" style={{ width: 420, height: 420, top: 40, right: -160, background: 'var(--magenta)', opacity: 0.1 }} />
       <div className="ambient-blob" style={{ width: 320, height: 320, bottom: -100, left: -100, background: 'var(--blue)', opacity: 0.1 }} />
-      <span className="section-numeral">02</span>
+      <span className="section-numeral">03</span>
 
       <div className="section-inner">
-        <div className="eyebrow-line">02 — TECH STACK</div>
+        <div className="eyebrow-line">03 — TECH STACK</div>
         <Reveal>
           <div className="section-label">Tools of the trade</div>
           <h2 className="section-title">

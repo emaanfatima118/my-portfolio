@@ -44,11 +44,11 @@ export function Contact() {
         animate={{ x: [0, -30, 0], y: [0, -20, 0] }}
         transition={{ duration: 17, repeat: Infinity, ease: 'easeInOut', delay: 1.5 }}
       />
-      <span className="section-numeral" style={{ right: '50%', marginRight: '-6rem' }}>04</span>
+      <span className="section-numeral" style={{ right: '50%', marginRight: '-6rem' }}>05</span>
 
       <div className="section-inner">
         <div className="eyebrow-line" style={{ justifyContent: 'center', maxWidth: 600, margin: '0 auto 1rem' }}>
-          04 — CONTACT
+          05 — CONTACT
         </div>
         <Reveal className="contact-inner">
           <div className="contact-status">

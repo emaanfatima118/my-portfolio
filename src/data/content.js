@@ -7,8 +7,9 @@ export const resumeUrl = '/EmaanFatima-CV.pdf';
 
 export const navLinks = [
   { id: 'about', label: 'About' },
+  { id: 'experience', label: 'Experience' },
   { id: 'stack', label: 'Stack' },
-  { id: 'projects', label: 'Work' },
+  { id: 'projects', label: 'Projects' },
   { id: 'contact', label: 'Contact' },
 ];
 
@@ -33,8 +34,8 @@ export const interests = [
 
 export const quickFacts = [
   { icon: 'location', text: 'Islamabad, Pakistan' },
-  { icon: 'graduation', text: 'Computer Science Student' },
-  { icon: 'briefcase', text: 'RedCoast' },
+  { icon: 'graduation', text: 'Computer Science, FAST-NUCES' },
+  { icon: 'briefcase', text: 'Software Engineer @ MCSquare' },
   { icon: 'globe', text: 'Open to opportunities' },
   { icon: 'sparkles', text: 'Loves elegant, purposeful code' },
 ];
@@ -50,6 +51,65 @@ export const aboutStats = [
   { value: '6+', label: 'Languages' },
   { value: '20+', label: 'Repositories' },
   { value: '3', label: 'Capstone-grade builds' },
+];
+
+export const experience = [
+  {
+    role: 'Software Engineer',
+    company: 'MCSquare',
+    period: 'Aug 2026 — Present',
+    current: true,
+    desc: 'GitHub workflows and CI/CD pipelines, plus building and testing an AI voice-bot web app.',
+    tags: ['CI/CD', 'GitHub Actions', 'AI Voice Bot'],
+    accent: 'violet',
+  },
+  {
+    role: 'Associate Software Engineer',
+    company: 'RedCoast',
+    period: 'Jun 2025 — Jul 2026',
+    desc: 'Professional Flutter development — shipped an AI image-generation app with Flutter and Firebase, then moved onto a client web project doing mostly Next.js frontend.',
+    tags: ['Flutter', 'Firebase', 'Next.js'],
+    accent: 'magenta',
+  },
+  {
+    role: 'Lab Intern',
+    company: 'AIMs Lab',
+    period: 'Dec 2024 — May 2025',
+    desc: 'Web scraping with Selenium and BeautifulSoup, plus research on deepfake AI models and dataset collection.',
+    tags: ['Selenium', 'Deepfake AI', 'Research'],
+    accent: 'amber',
+  },
+  {
+    role: 'Mobile Development Intern',
+    company: 'Cyblytics Lab',
+    period: 'Jul 2024 — Aug 2024',
+    desc: 'Firebase backend work paired with a Java-based mobile frontend.',
+    tags: ['Java', 'Firebase', 'Android'],
+    accent: 'blue',
+  },
+  {
+    role: 'Supply Chain Intern',
+    company: 'PepsiCo',
+    period: 'Jul 2024 — Aug 2024',
+    desc: 'Data management workshops in MS Access and dashboards; product analysis and machinery categorization.',
+    tags: ['MS Access', 'Data Analysis'],
+    accent: 'violet',
+  },
+];
+
+export const honors = [
+  {
+    icon: 'award',
+    title: "Dean's List",
+    desc: 'Semesters 4, 5, 7 & 8 — FAST-NUCES',
+    accent: 'amber',
+  },
+  {
+    icon: 'medal',
+    title: 'Silver Medal',
+    desc: '7th Semester — FAST-NUCES',
+    accent: 'violet',
+  },
 ];
 
 export const stackCategories = [

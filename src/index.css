@@ -583,6 +583,109 @@ img, svg { display: block; max-width: 100%; }
 }
 
 /* ============================================================
+   EXPERIENCE
+   ============================================================ */
+.exp-list {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  padding-left: 2.1rem;
+  max-width: 760px;
+}
+.exp-list::before {
+  content: '';
+  position: absolute;
+  left: 6px; top: 10px; bottom: 10px;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--border-strong), var(--border) 85%, transparent);
+}
+.exp-item { position: relative; }
+.exp-dot {
+  position: absolute;
+  left: -2.1rem; top: 1.35rem;
+  width: 13px; height: 13px;
+  border-radius: 50%;
+  background: var(--card-accent, var(--violet));
+  box-shadow: 0 0 0 4px var(--bg-soft), 0 0 0 5px color-mix(in srgb, var(--card-accent, var(--violet)) 40%, transparent);
+}
+.exp-item.is-current .exp-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+@keyframes pulse-dot {
+  0%, 100% { box-shadow: 0 0 0 4px var(--bg-soft), 0 0 0 5px color-mix(in srgb, var(--card-accent, var(--violet)) 40%, transparent); }
+  50% { box-shadow: 0 0 0 4px var(--bg-soft), 0 0 0 9px color-mix(in srgb, var(--card-accent, var(--violet)) 25%, transparent); }
+}
+
+.exp-card {
+  padding: 1.3rem 1.5rem;
+  border-top: 2px solid color-mix(in srgb, var(--card-accent, var(--violet)) 45%, var(--border));
+}
+.exp-card-head {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  gap: 1rem; flex-wrap: wrap;
+  margin-bottom: 0.7rem;
+}
+.exp-role { font-family: var(--font-display); font-size: 1.08rem; font-weight: 700; color: var(--text); }
+.exp-company {
+  display: flex; align-items: center; gap: 0.4rem;
+  font-size: 0.85rem; color: var(--card-accent, var(--violet-light));
+  margin-top: 0.25rem; font-weight: 500;
+}
+.exp-period {
+  display: flex; align-items: center; gap: 0.5rem;
+  font-family: var(--font-mono); font-size: 0.72rem;
+  color: var(--muted-dim); white-space: nowrap;
+  padding-top: 0.3rem;
+}
+.exp-period.current { color: var(--card-accent, var(--violet-light)); }
+.exp-period-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: #4ADE80;
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.18);
+}
+.exp-desc { font-size: 0.87rem; color: var(--muted); line-height: 1.6; margin-bottom: 0.9rem; }
+.exp-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.exp-tag {
+  padding: 0.22rem 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--card-accent, var(--violet-light));
+  background: color-mix(in srgb, var(--card-accent, var(--violet)) 12%, transparent);
+  border-radius: 4px;
+}
+
+.honors-block { margin-top: 2.8rem; max-width: 760px; }
+.honors-label {
+  font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em;
+  color: var(--muted-dim); margin-bottom: 1rem; font-weight: 500;
+}
+.honors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.honor-card {
+  display: flex; align-items: center; gap: 0.9rem;
+  padding: 1.1rem 1.3rem;
+  border-left: 2px solid color-mix(in srgb, var(--card-accent, var(--amber)) 55%, var(--border));
+}
+.honor-icon {
+  flex-shrink: 0;
+  width: 40px; height: 40px; border-radius: 11px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--card-accent, var(--amber));
+  background: color-mix(in srgb, var(--card-accent, var(--amber)) 16%, transparent);
+}
+.honor-title { font-size: 0.95rem; font-weight: 600; color: var(--text); }
+.honor-desc { font-size: 0.78rem; color: var(--muted); margin-top: 0.15rem; }
+
+@media (max-width: 640px) {
+  .exp-card-head { flex-direction: column; gap: 0.3rem; }
+  .exp-period { padding-top: 0; }
+}
+
+/* ============================================================
    STACK
    ============================================================ */
 .marquee {
